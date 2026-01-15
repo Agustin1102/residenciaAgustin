@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TableLayout
+        android:id="@+id/tvHistorial"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="*"
+        android:padding="16dp">
+
+        <!-- Si quieres encabezado de tabla -->
+        <TableRow
+            android:background="#DDDDDD"
+            android:padding="8dp">
+
+            <TextView
+                android:text="@string/stringTitulo1"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:background="@drawable/border_cell"
+                android:padding="8dp"/>
+
+            <TextView
+                android:text="@string/stringTitulo2"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:background="@drawable/border_cell"
+                android:padding="8dp"/>
+
+            <TextView
+                android:text="@string/stringTitulo3"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:background="@drawable/border_cell"
+                android:padding="8dp"/>
+        </TableRow>
+
+        <!-- Las filas con datos se agregan desde tu código Java -->
+        <!-- Cada registro sería una TableRow dinámica -->
+
+    </TableLayout>
+</ScrollView>

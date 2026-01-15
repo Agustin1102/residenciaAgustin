@@ -1,0 +1,226 @@
+<resources>
+    <string name="app_name">Fireflies</string>
+
+    <string name="version">Version 1.0.0</string>
+    <string name="tvacercade">About the Development</string>
+    <string name="acercadelDesarrollo">This mobile application, designed to interact with a firefly capture trap,
+        allows users to manage and monitor the device remotely. It integrates communication functions, such as
+        sending commands, and real-time data visualization. Its design focuses on a clear and accessible interface to
+        improve user experience and device control.</string>
+    <string name="tvProgramadores">Programmers</string>
+    <string name="programadores">• Agustin Camacho De La Torre — Android Developer</string>
+    <string name="email">agustincamacho1102@gmail.com</string>
+    <string name="programadores2">• Erika López Salgado — Biologist</string>
+    <string name="email2">erika@gmail.com</string>
+    <string name="programadores3">• M.S.C Luis Alberto Espejo Ponce — </string>
+    <string name="email3">luis.ep@zacapoaxtla.tecnm.mx</string>
+    <string name="tecnologiaUsada">Technologies Used</string>
+    <string name="desglose">• Android (Java)\n• ConstraintLayout and Material Components\n
+        • REST/HTTP for service consumption\n• JSON and local storage (SharedPreferences/Room)</string>
+    <string name="tvSoporte">Contact and Support</string>
+    <string name="tvSitioWeb">Website: https://www.somospro.com\nSupport: soporte@gmail.com</string>
+    <string name="sectionCopyright">© 2025 Residencias. All rights reserved.</string>
+
+    <string name="tituloLogin">Log In</string>
+    <string name="etUsuario">Username</string>
+    <string name="etContrasena">Password</string>
+    <string name="btnLogin">Log In</string>
+    <string name="cbRecordar">Remember User</string>
+
+    //controlledxml
+    <string name="tvTitle">Firefly Control</string>
+    <string name="btnLedOn">LED ON</string>
+    <string name="btnLedOff">LED OFF</string>
+    <string name="btnHembras">Females</string>
+    <string name="btnMachos">Males</string>
+    <string name="btnUnaHembra">One Female</string>
+    <string name="btnTresMachos">Three Males</string>
+    <string name="btnEncenderunLed">Turn On a LED</string>
+
+    <string name="btnEmpezar">Get Started</string>
+
+    <string name="statustv">Status: Disconnected</string>
+    <string name="btnOpen">Open Gates</string>
+    <string name="btnClose">Close Gates</string>
+    <string name="btnOpen1">Open Gate 1</string>
+    <string name="btnOpen2">Open Gate 2</string>
+    <string name="btnOpenVC">OPEN GATES</string>
+    <string name="btnModo">Automatic Mode: OFF</string>
+    <string name="btnManual">Manual Mode</string>
+
+    <string name="tvBienvenida">Welcome: </string>
+    <string name="cardCompuertas">Gate Control</string>
+    <string name="cardLeds">LED Control</string>
+    <string name="cardVisionC">Computer Vision</string>
+    <string name="cardHistorial">History</string>
+
+    //mainActivity
+    <string name="tvstatus">Sending command...</string>
+    <string name="commandAbrir">open</string>
+    <string name="commandCerrar">close</string>
+    <string name="commandresponds">Command "</string>
+    <string name="commandresponds2">" sent. Response: OK</string>
+    <string name="commandrespondserror">Error sending command. Code: </string>
+    <string name="errormenssage">Connection Error: </string>
+
+
+    <string name="statusTV">⏳ Checking connection...</string>
+    <string name="autobtnTextOn">Automatic Mode: ON</string>
+    <string name="autobtnTextOFF">Automatic Mode: OFF</string>
+    <string name="toastAutobtn">Automatic Mode</string>
+    <string name="toastAutomodoac">activated</string>
+    <string name="toastAutomododesc">deactivated</string>
+    <string name="notificacionauto">Automatic mode activated</string>
+    <string name="notificacionautodes">Automatic mode deactivated</string>
+    <string name="notifiacionmanualactiv">Manual Mode activated</string>
+    <string name="notificacionTitulo">Mode Changed</string>
+    <string name="verificarConexionyes">✅ Connected to FireflyBox</string>
+    <string name="verificarConexionno">❌ Not connected to FireflyBox</string>
+    <string name="toastcomand">Not connected to ESP32 network</string>
+
+    <string name="registrarUbicacionerror">Location not available</string>
+    <string name="errorUbicacionregis">Failed to get location</string>
+
+    <string name="msgLocalizacion">Geolocation error</string>
+
+
+    <!-- Movement and gate alerts -->
+    <string name="alert_movimiento_detectado">Movement detected! Gates closed automatically.</string>
+    <string name="alert_compuerta_abierta">Gate opened automatically.</string>
+    <string name="alert_compuerta_cerrada">Gate closed automatically.</string>
+
+    <!-- Notification titles -->
+    <string name="notificacion_movimiento">🚨 ESP32 Alert</string>
+    <string name="notificacion_compuerta_abierta">✅ ESP32</string>
+    <string name="notificacion_compuerta_cerrada">🔒 ESP32</string>
+    <string name="notificacion_modo_automatico">🤖 ESP32</string>
+
+    <!-- Texts displayed in alert TextView -->
+    <string name="tv_movimiento_detectado">⚠️ Movement detected, gates closed</string>
+    <string name="tv_compuerta_abierta">✅ Gate opened</string>
+    <string name="tv_compuerta_cerrada">🔒 Gate closed</string>
+
+    <!-- Texts for automatic mode -->
+    <string name="modo_automatico_on">Automatic Mode: ON</string>
+    <string name="modo_automatico_off">Automatic Mode: OFF</string>
+
+
+
+
+    <string name="responsCode">OK -> </string>
+    <string name="responsCodef">Connection Error</string>
+    <string name="expesion">Exception: </string>
+
+    <string name="menuConfig">Opening Settings...</string>
+    <string name="menucerrarSesion">Logging out...</string>
+    <string name="menuacercade">Opening About...</string>
+    <string name="menuregresarL">Returning to login</string>
+
+    <string name="toastIncorrecto">Incorrect username or password</string>
+    <string name="toastdatos">You must fill in all fields</string>
+    <string name="toastmenuolvido">Password recovery option</string>
+
+    <string name="itemTitle1">Welcome</string>
+    <string name="itemTitle2">Natural Magic</string>
+    <string name="itemTitle3">Connect</string>
+    <string name="itemDescription1">Explore the world of fireflies</string>
+    <string name="itemDescription2">Discover how they glow in the dark</string>
+    <string name="itemDescription3">To be able to visualize how they live</string>
+
+    //menu
+    <string name="menuregistrar">Register</string>
+    <string name="menuolvido">Forgot my password</string>
+    <string name="menuacerca">About</string>
+    <string name="menuconfiguracion">Settings</string>
+    <string name="menucerrarS">Log Out</string>
+
+    <string name="menu_exportar_xls">Export Excel</string>
+    <string name="menu_exportar_pdf">Export PDF</string>
+    <string name="menu_borrar_historial">Delete History</string>
+
+    //ControlActivity
+    <string name="menuregresar">Go back</string>
+
+    //Historial
+    <string name="tvregistroU">User Registration</string>
+    <string name="tvhistorial">There are no records in the history</string>
+    <string name="toasthistorial">No records found</string>
+    <string name="titlealertdialog">Confirm</string>
+    <string name="messageAlertdialog">Are you sure you want to delete the history?</string>
+    <string name="postivebutton">Yes</string>
+    <string name="toastalert">History deleted</string>
+    <string name="negativebutton">Cancel</string>
+    <string name="Toastmakepdf">PDF saved at: </string>
+    <string name="Toastmakeerrorpdf">Error exporting PDF: </string>
+    <string name="Toastmakexls">Excel saved at: </string>
+    <string name="Toastmakeerrorxls">Error exporting Excel: </string>
+    <string name="startactivity">Share file</string>
+
+    <string name="stringTitulo1">Date</string>
+    <string name="stringTitulo2">Event</string>
+    <string name="stringTitulo3">Location</string>
+
+    <!-- ModeloHistorial -->
+    <string name="msgloginsert">Record inserted: </string>
+    <string name="msglogerror">Error inserting record</string>
+    <string name="msglogerrorcatch">Error retrieving history</string>
+    <string name="msgloge">Failed to save history</string>
+    <string name="msglogdelete">Failed to delete history</string>
+
+
+
+    <string name="lomsggeoubi">Geolocation error</string>
+    <string name="toastlocalizacionn">Could not get current location</string>
+    <string name="logmsgubi">Error getting location</string>
+    <string name="toastper">Location permission denied. Location will not be recorded.</string>
+    <string name="toastregi">History automatically saved</string>
+    <string name="toastregierror">Error saving history</string>
+
+    //Configuracion Activity
+    <string name="tvEstado">Status: Connected to:</string>
+    <string name="tvEstadodesco">Status: Disconnected</string>
+    <string name="toastwifi">No Wi-Fi connection</string>
+    <string name="toastmakewifi">Connected to FireflyBox</string>
+    <string name="toastmakewifiotrared">Connected to another network: </string>
+
+    //Registro_usuario
+    <string name="texttoas">Registered User</string>
+    <string name="toastmake">Fill in all required information</string>
+    <string name="toastconfirm">Passwords do not match</string>
+    <string name="toastpaswdactu">Password updated successfully</string>
+    <string name="toastusrnoecontr">User not found</string>
+
+    <!-- activity_registro_usuarios -->
+    <string name="etContrasenania">Confirm Password</string>
+    <string name="btnRegistrar">Register</string>
+
+    <!-- activity_config -->
+    <string name="tvEstadoConexion">Status: Disconnected</string>
+    <string name="btnConfigurarWIFI">Connect to Wi-Fi</string>
+    <string name="etNuevaPsw">New Password</string>
+    <string name="btnResetPwd">Reset Password</string>
+
+    <!-- activity_restablecer pwd -->
+    <string name="textviewTitulo">Change Password</string>
+
+    <!-- item_onboarding -->
+    <string name="texttitle">Welcome</string>
+    <string name="textDescription">Explore the world of fireflies</string>
+
+    <string name="notification_motion_title">🚨 Motion Detected</string>
+    <string name="notification_firefly_title">✨ Firefly Detected</string>
+    <string name="notification_motion_text">Motion detected. The gates were automatically closed.</string>
+    <string name="notification_firefly_text">A firefly was detected. The gates were closed.</string>
+
+    <string name="channel_name">Alerts</string>
+    <string name="channel_description">Notifications for motion or firefly detection</string>
+
+    <string name="location_not_available">Location not available</string>
+    <string name="error_getting_location">Error retrieving location</string>
+    <string name="error_geocoding_location">Error geocoding location</string>
+
+    <string name="history_recorded">History recorded</string>
+    <string name="error_recording_history">Error recording history</string>
+
+
+</resources>

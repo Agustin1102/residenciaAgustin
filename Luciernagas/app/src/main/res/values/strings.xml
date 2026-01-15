@@ -1,0 +1,243 @@
+<resources>
+    <string name="app_name">Luciernagas</string>
+
+    //Contenido del acerca de
+    <string name="version">Versión 1.0.0</string>
+    <string name="tvacercade">Acerca del Desarrollo</string>
+    <string name="acercadelDesarrollo">Esta aplicación móvil, diseñada para interactuar con una trampa de captura de luciérnagas,
+        permite a los usuarios gestionar y monitorear el dispositivo de forma remota. Integra funciones de comunicación, como
+        envío de comandos, y visualización de datos en tiempo real. Su diseño se enfoca en una interfaz clara y accesible para
+        mejorar la experiencia de usuario y el control del dispositivo.</string>
+    <string name="tvProgramadores">Programadores</string>
+    <string name="programadores">• Agustin Camacho De La Torre — Desarrollador Android</string>
+    <string name="email">agustincamacho1102@gmail.com</string>
+    <string name="programadores2">• Erika López Salgado — Biologa</string>
+    <string name="email2">erika@gmail.com</string>
+    <string name="programadores3">• M.S.C Luis Alberto Espejo Ponce — </string>
+    <string name="email3">luis.ep@zacapoaxtla.tecnm.mx</string>
+    <string name="tecnologiaUsada">Tecnologías utilizadas</string>
+    <string name="desglose">• Android (Java)\n• ConstraintLayout y Material Components\n
+        • REST/HTTP para consumo de servicios\n• JSON y almacenamiento local (SharedPreferences/Room)</string>
+    <string name="tvSoporte">Contacto y Soporte</string>
+    <string name="tvSitioWeb">Sitio: https://www.somospro.com\nSoporte: soporte@gmail.com</string>
+    <string name="sectionCopyright">© 2025 Residencias. Todos los derechos reservados.</string>
+
+    //Iniciar Sesion
+    <string name="tituloLogin">Iniciar Sesión</string>
+    <string name="etUsuario">Usuario</string>
+    <string name="etContrasena">Contraseña</string>
+    <string name="btnLogin">Iniciar Sesión</string>
+    <string name="cbRecordar">Recordar Usuario</string>
+
+    //controlled_xml
+    <string name="tvTitle">Control de Luciérnagas</string>
+    <string name="btnLedOn">LED ON</string>
+    <string name="btnLedOff">LED OFF</string>
+    <string name="btnHembras">Hembras</string>
+    <string name="btnMachos">Machos</string>
+    <string name="btnUnaHembra">Una Hembra</string>
+    <string name="btnTresMachos">Tres Machos</string>
+    <string name="btnEncenderunLed">Encender un LED</string>
+
+    //activity_onboarding
+    <string name="btnEmpezar">Empezar</string>
+
+    //activity_main
+    <string name="statustv">Estado: Desconectado</string>
+    <string name="btnOpen">Abrir Puertas</string>
+    <string name="btnClose">Cerrar Puertas</string>
+    <string name="btnOpen1">Abrir Compuerta 1</string>
+    <string name="btnOpen2">Abrir Compuerta 2</string>
+    <string name="btnOpenVC">ABRIR COMPUERTAS</string>
+    <string name="btnModo">Modo Automático: OFF</string>
+    <string name="btnManual">Modo Manual</string>
+
+    <string name="manualbtnTextON">Manual activo</string>
+
+
+
+    //activity_dashboard
+    <string name="tvBienvenida">Bienvenido: </string>
+    <string name="cardCompuertas">Control de Compuertas</string>
+    <string name="cardLeds">Control de LEDs</string>
+    <string name="cardVisionC">Vision por Computadora</string>
+    <string name="cardHistorial">Historial</string>
+
+    //mainactivity
+    <string name="tvstatus">Enviando comando...</string>
+    <string name="commandAbrir">abrir</string>
+    <string name="commandCerrar">cerrar</string>
+    <string name="commandresponds">Comando "</string>
+    <string name="commandresponds2">" enviado. Respuesta: OK</string>
+    <string name="commandrespondserror">Error al enviar comando. Código: </string>
+    <string name="errormenssage">Error de conexión: </string>
+
+    <string name="statusTV">⏳ Verificando conexión...</string>
+    <string name="autobtnTextOn">Modo Automático: ON</string>
+    <string name="autobtnTextOFF">Modo Automático: OFF</string>
+    <string name="toastAutobtn">Modo Autómatico </string>
+    <string name="toastAutomodoac">activado</string>
+    <string name="toastAutomododesc">desactivado</string>
+    <string name="notificacionauto">Modo automático activado</string>
+    <string name="notificacionautodes">Modo automático desactivado</string>
+    <string name="notifiacionmanualactiv">Modo Manual activado</string>
+    <string name="notificacionTitulo">Modo Cambiado</string>
+    <string name="verificarConexionyes">✅ Conectado a la red FireflyBox</string>
+    <string name="verificarConexionno">❌ No conectado a la red FireflyBox</string>
+    <string name="toastcomand">No conectado a la red ESP32</string>
+
+
+    <!-- Alertas de movimiento y compuertas -->
+    <string name="alert_movimiento_detectado">¡Movimiento detectado! Compuertas cerradas automáticamente.</string>
+    <string name="alert_compuerta_abierta">Compuerta abierta automáticamente.</string>
+    <string name="alert_compuerta_cerrada">Compuerta cerrada automáticamente.</string>
+
+    <!-- Títulos de notificaciones -->
+    <string name="notificacion_movimiento">🚨 Alerta ESP32</string>
+    <string name="notificacion_compuerta_abierta">✅ ESP32</string>
+    <string name="notificacion_compuerta_cerrada">🔒 ESP32</string>
+    <string name="notificacion_modo_automatico">🤖 ESP32</string>
+
+    <!-- Textos que se muestran en el TextView de alertas -->
+    <string name="tv_movimiento_detectado">⚠️ Movimiento detectado, compuertas cerradas</string>
+    <string name="tv_compuerta_abierta">✅ Compuerta abierta</string>
+    <string name="tv_compuerta_cerrada">🔒 Compuerta cerrada</string>
+
+    <!-- Textos para el modo automático -->
+    <string name="modo_automatico_on">Modo Automático: ON</string>
+    <string name="modo_automatico_off">Modo Automático: OFF</string>
+
+
+    //ControlLed
+    <string name="responsCode">OK -> </string>
+    <string name="responsCodef">Error de conexión</string>
+    <string name="expesion">Excepción: </string>
+
+    //DashboardActivity
+    <string name="menuConfig">Abriendo Configuración...</string>
+    <string name="menucerrarSesion">Cerrando sesión...</string>
+    <string name="menuacercade">Abriendo Acerca De...</string>
+    <string name="menuregresarL">Regrando a Login</string>
+
+    //Login
+    <string name="toastIncorrecto">Usuario o contraseña incorrectos</string>
+    <string name="toastdatos">Debes llenar todos los campos</string>
+    <string name="toastmenuolvido">Opción de recuperar contraseña</string>
+
+    //OnboardingActivity
+    <string name="itemTitle1">Bienvenido</string>
+    <string name="itemTitle2">Magia Natural</string>
+    <string name="itemTitle3">Conéctate</string>
+    <string name="itemDescription1">Explora el mundo de las luciérnagas</string>
+    <string name="itemDescription2">Descubre cómo brillan en la oscuridad</string>
+    <string name="itemDescription3">Para poder vizualizar como es que viven</string>
+
+    //menu
+    <string name="menuregistrar">Registrar</string>
+    <string name="menuolvido">Olvidé mi contraseña</string>
+    <string name="menuacerca">Acerca de</string>
+    <string name="menuconfiguracion">Configuración</string>
+    <string name="menucerrarS">Cerrar Sesión</string>
+
+    //menu_historial
+    <string name="menu_exportar_xls">Exportar Excel</string>
+    <string name="menu_exportar_pdf">Exportar PDF</string>
+    <string name="menu_borrar_historial">Borrar Historial</string>
+
+    //ControlActivity
+    <string name="menuregresar">Regresar</string>
+
+    //Historial
+    <string name="tvregistroU">Registro de Usuarios</string>
+    <string name="tvhistorial">No hay registros en el historial</string>
+    <string name="toasthistorial">No se encontraron registros</string>
+
+
+    <string name="titlealertdialog">Confirmar</string>
+    <string name="messageAlertdialog">¿Seguro que deseas borrar el historial?</string>
+    <string name="postivebutton">Sí</string>
+    <string name="toastalert">Historial borrado</string>
+    <string name="negativebutton">Cancelar</string>
+    <string name="Toastmakepdf">PDF guardado en: </string>
+    <string name="Toastmakeerrorpdf">Error al exportar PDF: </string>
+    <string name="Toastmakexls">Excel guardado en: </string>
+    <string name="Toastmakeerrorxls">Error al exportar Excel: </string>
+    <string name="startactivity">Compartir archivo</string>
+
+    <string name="stringTitulo1">Fecha</string>
+    <string name="stringTitulo2">Evento</string>
+    <string name="stringTitulo3">Ubicación</string>
+
+    //ModeloHistorial
+    <string name="msgloginsert">Registro insertado: </string>
+    <string name="msglogerror">Error al insertar registro</string>
+    <string name="msglogerrorcatch">Error al obtener historial</string>
+    <string name="msgloge">Error al insertar historial</string>
+    <string name="msglogdelete">Error al borrar historial</string>
+
+
+    <string name="lomsggeoubi">Error de geolocalización</string>
+
+    <string name="toastlocalizacionn">No se pudo obtener la ubicación actual</string>}
+    <string name="logmsgubi">Error al obtener la ubicación</string>
+
+    <string name="toastper">Permiso de ubicación denegado. No se podrá registrar la ubicación.</string>
+    <string name="toastregi">Historial registrado automáticamente</string>
+    <string name="toastregierror">Error al registrar historial</string>
+
+    <string name="registrarUbicacionerror">Ubicación no disponible</string>
+    <string name="errorUbicacionregis">Error al obtener la ubicación</string>
+
+    <string name="msgLocalizacion">Error geolocalización</string>
+
+
+    //Configuracion Activity
+    <string name="tvEstado">Estado: Conectado a:</string>
+    <string name="tvEstadodesco">Estado: Desconectado</string>
+    <string name="toastwifi">No hay conexión WI-FI</string>
+    <string name="toastmakewifi">Conectado a FireflyBox</string>
+    <string name="toastmakewifiotrared">Conectado a otra red: </string>
+
+    //Registro_usuario
+    <string name="texttoas">Usuario Registrado</string>
+    <string name="toastmake">Llena todos los datos requeridos</string>
+    <string name="toastconfirm">Las contraseñas no coinciden</string>
+    <string name="toastpaswdactu">Contraseña actualizada correctamente</string>
+    <string name="toastusrnoecontr">Usuario no encontrado</string>
+
+    //activity_registro_usuarios
+    <string name="etContrasenania">Confirmar Contraseña</string>
+    <string name="btnRegistrar">Registrar</string>
+
+    //activty_config
+    <string name="tvEstadoConexion">Estado: Desconectado</string>
+    <string name="btnConfigurarWIFI">Conectar a red Wi-Fi</string>
+    <string name="etNuevaPsw">Nueva Contraseña</string>
+    <string name="btnResetPwd">Restablecer Contraseña</string>
+
+    //activity_restablecer pwd
+    <string name="textviewTitulo">Cambio de Contraseña</string>
+
+    //item_oboarding
+    <string name="texttitle">Bienvenido</string>
+    <string name="textDescription">Explora el mundo de las luciérnagas</string>
+
+
+    <string name="notification_motion_title">🚨 Movimiento Detectado</string>
+    <string name="notification_firefly_title">✨ Luciérnaga Detectada</string>
+    <string name="notification_motion_text">Se detectó movimiento. Las compuertas fueron cerradas automáticamente.</string>
+    <string name="notification_firefly_text">Se detectó una luciérnaga. Las compuertas fueron cerradas.</string>
+
+    <string name="channel_name">Alertas</string>
+    <string name="channel_description">Notificaciones de detección de movimiento o luciérnagas</string>
+    <string name="location_not_available">Ubicación no disponible</string>
+    <string name="error_getting_location">Error al obtener ubicación</string>
+    <string name="error_geocoding_location">Error al geocodificar ubicación</string>
+
+    <string name="history_recorded">Historial registrado</string>
+    <string name="error_recording_history">Error al registrar historial</string>
+
+
+
+
+</resources>

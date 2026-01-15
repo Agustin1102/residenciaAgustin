@@ -1,0 +1,23 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_configuracion"
+        android:title="@string/menuconfiguracion"
+        android:icon="@drawable/ic_settings"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_acerca_de"
+        android:title="@string/menuacerca"
+        android:icon="@drawable/ic_info"
+        app:showAsAction="never" />
+
+
+
+    <item
+        android:id="@+id/menu_regresar"
+        android:title="@string/menuregresar"
+        android:icon="@drawable/arrow_back2"
+        app:showAsAction="ifRoom|withText" />
+</menu>
